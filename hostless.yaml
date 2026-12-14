@@ -1,0 +1,9 @@
+build:
+  system: docker
+
+dockerfile_path: "./Dockerfile"
+
+health_check:
+  type: http
+  http_path: "/health"
+  interval_in_seconds: 10
